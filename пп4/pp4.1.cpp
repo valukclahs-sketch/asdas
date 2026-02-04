@@ -3,7 +3,7 @@
 #include <sstream>
 
 using namespace std;
-
+//ujqlf 
 // Проверка на английские гласные
 bool isVowel(char c) {
     c = tolower(c);
